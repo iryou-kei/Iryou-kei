@@ -18,6 +18,6 @@
 ⠀ ⠀⠀           ⠀                     ─────────────────
 
 ⠀        
-⠀                 ⠀    <img width="200" height="200" align="right" src="https://github.com/user-attachments/assets/4338ae6c-c504-4484-9820-043194bcf1f3" />
-   ⠀               ⠀ 
+⠀         <img width="200" height="200" alt="image" src="https://github.com/user-attachments/assets/af6bf2a9-0995-48c6-82d3-c886a1007112" />
+        ⠀    
 

@@ -10,4 +10,3 @@
 
 
 
-<img width="450" height="270" align="left" arc="image" src="https://github.com/user-attachments/assets/01c9aca5-73da-40b2-93eb-6a92cdbf0bf1" />

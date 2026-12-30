@@ -18,5 +18,6 @@
 ⠀ ⠀⠀           ⠀                     ─────────────────
 
 ⠀        
-⠀                     ⠀       ⠀        [新book](https://adhdemon.atabook.org)          ⠀ 
+⠀                     ⠀    <img width="100" height="100" alt="image" src="https://github.com/user-attachments/assets/4338ae6c-c504-4484-9820-043194bcf1f3" />
+   ⠀               ⠀ 
 
